@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rawan\\source\\repos\\FizzBuzz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5300838D-A41A-4CB8-A30D-729F0EA2FC24}|FizzBuzz\\FizzBuzz.csproj|c:\\users\\rawan\\source\\repos\\fizzbuzz\\fizzbuzz\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5300838D-A41A-4CB8-A30D-729F0EA2FC24}|FizzBuzz\\FizzBuzz.csproj|solutionrelative:fizzbuzz\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Rawan\\source\\repos\\FizzBuzz\\FizzBuzz\\Class1.cs",
+              "RelativeDocumentMoniker": "FizzBuzz\\Class1.cs",
+              "ToolTip": "C:\\Users\\Rawan\\source\\repos\\FizzBuzz\\FizzBuzz\\Class1.cs",
+              "RelativeToolTip": "FizzBuzz\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:25:59.848Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
